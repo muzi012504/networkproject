@@ -1,0 +1,4 @@
+IP,samples,avg_latency,avg_jitter,avg_throughput,health_score,stability_status
+172.20.10.5,1,197.18,269.30,0.0,20,Not enough history
+172.20.10.1,1,6.88,0.56,0.0,82,Not enough history
+172.20.10.4,1,0.05,0.01,0.0,85,Not enough history

@@ -1,0 +1,13 @@
+{
+  "schema": "net-topology/v1",
+  "mode": "star",
+  "nodes": [
+    {"id": "dev-ip-172-20-10-1", "ip": "172.20.10.1", "hostname": "_gateway", "role": "gateway"},
+    {"id": "dev-ip-172-20-10-4", "ip": "172.20.10.4", "hostname": "awais-ThinkPad-T460s", "role": "host"},
+    {"id": "dev-ip-172-20-10-5", "ip": "172.20.10.5", "hostname": "Unknown", "role": "host"}
+  ],
+  "links": [
+    {"source": "dev-ip-172-20-10-1", "target": "dev-ip-172-20-10-4", "type": "inferred-l2", "confidence": 0.65},
+    {"source": "dev-ip-172-20-10-1", "target": "dev-ip-172-20-10-5", "type": "inferred-l2", "confidence": 0.65}
+  ]
+}

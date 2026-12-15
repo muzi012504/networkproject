@@ -1,0 +1,5 @@
+Timestamp,IP,AlertType,Severity,Message
+2026-06-01 16:11:11,172.20.10.1,No Throughput Data,Info,Throughput is zero. This may mean no iperf3 server is running on the target.
+2026-06-01 16:11:11,172.20.10.5,High Latency,Warning,Latency is 197.18 ms above 100 ms
+2026-06-01 16:11:11,172.20.10.5,High Jitter,Warning,Jitter is 269.30 ms above 30 ms
+2026-06-01 16:11:11,172.20.10.4,Missing MAC,Info,MAC address could not be resolved.
