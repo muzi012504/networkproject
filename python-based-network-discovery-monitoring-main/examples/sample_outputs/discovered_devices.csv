@@ -1,4 +1,0 @@
-IP,MAC,Device,Type,NodeID,Timestamp
-172.20.10.1,d6:ff:1a:1e:54:64,_gateway,Unknown,dev-ip-172-20-10-1,2026-06-01 16:10:54
-172.20.10.5,e6:25:e3:13:29:f5,Unknown,Unknown,dev-ip-172-20-10-5,2026-06-01 16:10:54
-172.20.10.4,Unknown,awais-ThinkPad-T460s,This Machine,dev-ip-172-20-10-4,2026-06-01 16:10:54

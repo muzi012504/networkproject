@@ -1,4 +1,0 @@
-IP,MAC,Hostname,Type,OpenPorts,FingerprintConfidence
-172.20.10.1,d6:ff:1a:1e:54:64,_gateway,Router/Gateway,53,75
-172.20.10.4,Unknown,awais-ThinkPad-T460s,Laptop,,75
-172.20.10.5,e6:25:e3:13:29:f5,Unknown,Host/Unknown,,35

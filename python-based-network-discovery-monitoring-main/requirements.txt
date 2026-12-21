@@ -1,9 +1,0 @@
-pandas
-matplotlib
-networkx
-scapy
-pydot
-speedtest-cli
-streamlit
-plotly
-pyvis
